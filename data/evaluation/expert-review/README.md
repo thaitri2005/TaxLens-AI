@@ -1,8 +1,10 @@
 # Expert review packet
 
-For the domain expert introduced by Prof. Thanh (24/11/2026). The review page is published as a private
-claude.ai artifact (`index.html` with `packet.json`); answers are stored in its database, collection
-`reviews`, one document per item, and read back with the ArtifactData tool.
+For the domain expert introduced by Prof. Thanh (24/11/2026). She is outside the claude.ai organization,
+so the review goes to her as an Excel workbook by email (07/12/2026): `build_workbook.py` writes
+`TaxLens-expert-review.xlsx` from `packet.json` (same items and choices as the page, without the judge's
+grades), and `read_workbook.py` reads the filled file back into JSON. The claude.ai page (`index.html`)
+stays for reviewers inside the organization.
 
 - `collect.py` gathers the content from the corpus and saved runs (no model calls), into `packet-data.json`.
 - `packet.json` is the filtered set the page shows: 25 documents flagged as "may have ended", 13 old
