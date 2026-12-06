@@ -1,8 +1,8 @@
-"""Build the expert review as an Excel workbook, for an expert outside the claude.ai organization.
+"""Build the expert review as an Excel workbook, to send to the expert by email.
 
     python data/evaluation/expert-review/build_workbook.py [--output PATH]
 
-Same content and choices as index.html, from packet.json. The model judge's grades are left out, so
+The items come from packet.json. The model judge's grades are left out, so
 they cannot influence the expert. Read the filled workbook back with read_workbook.py.
 """
 
@@ -21,7 +21,7 @@ ANSWER_FILL = PatternFill("solid", fgColor="FFF2CC")
 HEADER_FILL = PatternFill("solid", fgColor="D9E1F2")
 WRAP = Alignment(wrap_text=True, vertical="top")
 
-# Sheet name, intro, choices (same as index.html), note prompt, columns (header, width).
+# Sheet name, intro, choices, note prompt, columns (header, width).
 SHEETS = {
     "endings": (
         "1 Endings",

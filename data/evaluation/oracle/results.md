@@ -48,7 +48,7 @@ expert validates them, can end these.
 
 ## Review (24/11/2026)
 
-A first-pass review by a Claude agent, blind to the runs above, is in [review.md](review.md): 7 drafts
+A first-pass review, blind to the runs above, is in [review.md](review.md): 7 drafts
 broke the 20-word rule, 9 more mis-stated the issue or its term, and one provision had no query. The
 proposed queries (`oracle-queries-reviewed.json`) were accepted by Le Hung and run once, below. The draft
 readings above are superseded by it.

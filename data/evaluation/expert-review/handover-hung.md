@@ -5,8 +5,7 @@ contact. Everything below is a suggestion only: keep, change or drop any of it.
 
 ## Status
 
-- Not sent. The claude.ai review page cannot be shared outside the organization, so the review goes as
-  the Excel file `TaxLens-expert-review.xlsx` (built by `build_workbook.py` from `packet.json`).
+- Not sent. The review goes as the Excel file `TaxLens-expert-review.xlsx` (built by `build_workbook.py` from `packet.json`).
 - Prof. Thanh is waiting for An's feedback (his email of early December), so sooner is better.
 
 ## What the file asks (about 2 hours 15 minutes in all, any part on its own)

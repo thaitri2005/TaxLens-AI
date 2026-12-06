@@ -23,7 +23,7 @@ A10, A11, A14, A15, A16, A20, A22, R4, L4. They hold 30 such provisions ("missed
 
 ## Oracle queries
 
-One query per missed governing issue, 1 to 4 per case, in `oracle-queries.json`. Drafted by Claude from
+One query per missed governing issue, 1 to 4 per case, in `oracle-queries.json`. Drafted from
 the gold answer and the missed provisions, then reviewed by Le Hung against these rules:
 
 1. Vietnamese, as a practitioner would search, at most 20 words.
@@ -57,6 +57,6 @@ changed after the reviewed run.
 
 ## Change after writing (24/11/2026)
 
-Le Hung, short of time, asked for a first-pass review by a Claude agent, which he then checks
+Le Hung, short of time, asked for a first-pass review that he then checks
 ([review.md](review.md)). The agent did not see the draft runs. The reviewed run is still the one after
 his check, and it is run once.

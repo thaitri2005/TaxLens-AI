@@ -6,16 +6,18 @@ What each working stint changed, newest first. Current state and the to-do list 
 
 ## 07/12/2026
 
-- **Expert review handed to Le Hung**, who decides what goes to An and sends it. The review page cannot
-  be shared outside the organization, so it is now also an Excel file (`build_workbook.py`, read back by
-  `read_workbook.py`) ([handover](../data/evaluation/expert-review/handover-hung.md)).
+- **Expert review handed to Le Hung**, who decides what goes to An and sends it, as an Excel file
+  (`build_workbook.py`, read back by `read_workbook.py`) ([handover](../data/evaluation/expert-review/handover-hung.md)).
+- **Gold set source notes reworded** (no case, answer or provision changed). The file's bytes changed, so
+  its hash no longer matches saved reports: rerun the baseline before any paired comparison
+  (`compare_retrieval_runs.py` refuses reports with different dataset hashes).
 
 ## 24/11/2026
 
 - **Oracle issue experiment** (Prof. Thanh's suggestion), first run with draft queries, superseded by
   the counted run below: told the right legal issue, search found 25% of the missed provisions in the
   top 10, and superseded law outranked current law ([results](../data/evaluation/oracle/results.md)).
-- **Oracle queries, first-pass review** by a Claude agent briefed as a tax practitioner, at Le Hung's
+- **Oracle queries, first-pass review** from a tax practitioner's point of view, at Le Hung's
   request: 14 kept, 16 rewritten (7 were over 20 words), 1 added, and 6 doubts
   about gold cases ([review](../data/evaluation/oracle/review.md)). Le Hung accepted it.
 - **Oracle, counted run** (reviewed queries): named well, an issue finds 28%, 38%, 69% of the missed

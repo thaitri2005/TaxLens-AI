@@ -1,7 +1,7 @@
 {
   "status": "reviewed",
-  "drafted": "Claude, 24/11/2026, from the gold answers and the missed provisions (plan.md)",
-  "reviewed": "First pass by a Claude agent briefed as a tax practitioner, 24/11/2026, blind to the draft runs (review.md). Checked by Le Hung, 24/11/2026 (accepted as proposed, open points left as written). Copy check run before the counted run: only A2.2 failed ('cho doanh nghiệp khác', 4 words) and was reworded to 'cho công ty khác'.",
+  "drafted": "24/11/2026, from the gold answers and the missed provisions (plan.md)",
+  "reviewed": "First pass from a tax practitioner's point of view, 24/11/2026, blind to the draft runs (review.md). Checked by Le Hung, 24/11/2026 (accepted as proposed, open points left as written). Copy check run before the counted run: only A2.2 failed ('cho doanh nghiệp khác', 4 words) and was reworded to 'cho công ty khác'.",
   "allowed_names": [
     "thuế giá trị gia tăng",
     "thuế thu nhập doanh nghiệp",

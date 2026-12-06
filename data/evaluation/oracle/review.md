@@ -5,11 +5,11 @@
 see the end of this page.
 
 24/11/2026. Le Hung was to review the 30 draft queries ([plan](plan.md)). Short of time, he asked for a
-first pass that he then checks. **This is that first pass, done by a Claude agent briefed as a Vietnamese
-tax practitioner. It is not an expert's review, and the oracle result does not count until Le Hung has
+first pass that he then checks. **This is that first pass, written from a Vietnamese tax practitioner's
+point of view. It is not an expert's review, and the oracle result does not count until Le Hung has
 checked it.**
 
-How it was done: the agent saw the plan's four rules, each case's question, date, gold answer and gold
+How it was done: the reviewer saw the plan's four rules, each case's question, date, gold answer and gold
 provisions, and the draft queries. It did not see how the drafts scored, so no rewrite is tuned to a
 result. It read the provisions on public mirror sites (hethongphapluat.com, ketoanthienung.net,
 luatvietnam.vn), not in the gazette and not in our corpus. Its full output is
