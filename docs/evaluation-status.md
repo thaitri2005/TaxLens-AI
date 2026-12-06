@@ -166,6 +166,8 @@ L = more. Mark each done here when finished. **No numbered item is open (24/11/2
 An, a tax expert introduced by Prof. Thanh (24/11/2026), has a review page for items 1, 4 and the
 answer grades: 25 flagged endings, 13 old documents with no recorded ending, the essential provisions of
 the 17 hard cases, and the 16 graded answers ([packet](../data/evaluation/expert-review/README.md)).
+**Not sent yet; owned by Le Hung since 07/12/2026**, who decides what goes and sends it, as an Excel file
+since the page cannot be shared outside the organization ([handover](../data/evaluation/expert-review/handover-hung.md)).
 
 Waiting on a person (24/11/2026); code items above that depend on one say so.
 

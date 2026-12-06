@@ -4,6 +4,12 @@ What each working stint changed, newest first. Current state and the to-do list 
 [evaluation-status.md](evaluation-status.md); every measurement is in
 [retrieval-experiments.md](retrieval-experiments.md).
 
+## 07/12/2026
+
+- **Expert review handed to Le Hung**, who decides what goes to An and sends it. The review page cannot
+  be shared outside the organization, so it is now also an Excel file (`build_workbook.py`, read back by
+  `read_workbook.py`) ([handover](../data/evaluation/expert-review/handover-hung.md)).
+
 ## 24/11/2026
 
 - **Oracle issue experiment** (Prof. Thanh's suggestion), first run with draft queries, superseded by

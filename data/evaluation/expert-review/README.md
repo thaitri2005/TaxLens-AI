@@ -1,5 +1,7 @@
 # Expert review packet
 
+**Owned by Le Hung since 07/12/2026; status and next steps in [handover-hung.md](handover-hung.md).**
+
 For the domain expert introduced by Prof. Thanh (24/11/2026). She is outside the claude.ai organization,
 so the review goes to her as an Excel workbook by email (07/12/2026): `build_workbook.py` writes
 `TaxLens-expert-review.xlsx` from `packet.json` (same items and choices as the page, without the judge's
