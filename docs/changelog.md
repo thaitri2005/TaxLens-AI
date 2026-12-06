@@ -8,9 +8,6 @@ What each working stint changed, newest first. Current state and the to-do list 
 
 - **Expert review handed to Le Hung**, who decides what goes to An and sends it, as an Excel file
   (`build_workbook.py`, read back by `read_workbook.py`) ([handover](../data/evaluation/expert-review/handover-hung.md)).
-- **Gold set source notes reworded** (no case, answer or provision changed). The file's bytes changed, so
-  its hash no longer matches saved reports: rerun the baseline before any paired comparison
-  (`compare_retrieval_runs.py` refuses reports with different dataset hashes).
 
 ## 24/11/2026
 
