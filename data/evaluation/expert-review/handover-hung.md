@@ -1,7 +1,7 @@
 # Expert review: handed to Le Hung (07/12/2026)
 
 **Owner: Le Hung.** He decides what goes to An, how it is worded and when, sends it himself, and is her
-contact. Everything below was prepared by Tri and is a suggestion only: keep, change or drop any of it.
+contact. Everything below is a suggestion only: keep, change or drop any of it.
 
 ## Status
 
@@ -30,7 +30,7 @@ contact. Everything below was prepared by Tri and is a suggestion only: keep, ch
 
 ## Suggested points for the covering email
 
-Tri drafted one (kept outside the repo, since the repo is public; ask him for it). Its points: what
+Hung writes his own; nothing needs to come from Tri. Points worth covering: what
 TaxLens is and how it is measured (34 gold cases; essential provisions in the top 5 at 0.31, top 20 at
 0.53; 8 of 15 answers correct, 2 wrong, 5 refused); why an expert is needed (old law with no recorded
 ending, an unvalidated ending rule, possibly wrong gold provisions, an AI judge of unknown reliability);
